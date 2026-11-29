@@ -8,7 +8,7 @@ A file manager for the **Shanling Q2** running [Q2 Pod](https://github.com/Diamo
 
 **By hand:**
 
-1. Download `q2-filebrowser-*.zip` from the [latest release](https://github.com/DiamondBond/q2-filebrowser/releases/latest).
+1. Download `q2-filebrowser-*.zip` from the [latest release](https://github.com/group-a-study/q2-filebrowser/releases/latest).
 2. Power the Q2 off, then put its microSD card in your computer.
 3. Unzip the file to the card's root, so the card has `.filebrowser/q2-filebrowser`, `.filebrowser/run`, `.filebrowser/q2app` and its icons `.filebrowser/icon.png` and `.filebrowser/icon-40.png`. The leading dot hides the folder on macOS (Cmd+Shift+. in Finder shows it) and Linux.
 4. Eject the card, put it back in the Q2 and power it on.

@@ -25,7 +25,7 @@ Install
 -------
 
 Q2 Pod's Library -> App Store installs the latest release over Wi-Fi. By hand, unzip
-q2-filebrowser-*.zip from https://github.com/DiamondBond/q2-filebrowser/releases/latest to the
+q2-filebrowser-*.zip from https://github.com/group-a-study/q2-filebrowser/releases/latest to the
 card's root with the Q2 powered off. See the top-level README.md.
 
 Build
